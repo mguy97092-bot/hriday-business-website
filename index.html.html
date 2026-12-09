@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hriday Dave | Social Media Assistant</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #10182d;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #65e6c4;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #65e6c4;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.hero {
+    min-height: 490px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(120deg, #10182d, #153b49);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    line-height: 1.15;
+    max-width: 750px;
+}
+
+.hero h1 span {
+    color: #65e6c4;
+}
+
+.hero p {
+    margin: 22px 0;
+    color: #c4d2df;
+    max-width: 580px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: #65e6c4;
+    color: #07151a;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    width: fit-content;
+    margin-top: 10px;
+}
+
+h2 {
+    font-size: 35px;
+    margin-bottom: 18px;
+    color: #65e6c4;
+}
+
+.subtitle {
+    color: #b6c2d0;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #17233a;
+    padding: 25px;
+    border-radius: 13px;
+    border: 1px solid #293b53;
+}
+
+.card h3 {
+    color: #65e6c4;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #c3cfdb;
+}
+
+.alt {
+    background: #10182d;
+}
+
+.price {
+    font-size: 48px;
+    font-weight: bold;
+    color: #65e6c4;
+    margin: 15px 0;
+}
+
+.price span {
+    font-size: 17px;
+    color: #c3cfdb;
+}
+
+.steps {
+    margin-top: 25px;
+}
+
+.steps p {
+    margin: 15px 0;
+    background: #17233a;
+    padding: 16px;
+    border-radius: 9px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #080d19;
+    color: #aab7c7;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HRIDAY DAVE.</div>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- SECTION 1: HOME -->
+<section class="hero">
+    <h1>Your Social Media.<br>
+    <span>Handled Every Sunday.</span></h1>
+
+    <p>
+    Hi! I'm Hriday Dave, a social media assistant.
+    I help businesses stay active online by managing
+    their weekly video posting.
+    </p>
+
+    <a href="#contact" class="btn">Work With Me →</a>
+</section>
+
+<!-- SECTION 2: SERVICES -->
+<section id="services">
+    <h2>What I Will Do</h2>
+    <p class="subtitle">
+    Simple, reliable weekly social media assistance.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🎬 Video Posting</h3>
+            <p>I will post the videos you send me on your chosen social media account.</p>
+        </div>
+
+        <div class="card">
+            <h3>📅 Sunday Management</h3>
+            <p>Your videos will be posted every Sunday. You can send multiple videos for posting.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Saturday Requests</h3>
+            <p>Need something urgently? Saturday posting can be arranged when agreed in advance.</p>
+        </div>
+
+        <div class="card">
+            <h3>📱 Account Assistance</h3>
+            <p>I will help keep your account active through consistent video publishing.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 3: PROCESS -->
+<section class="alt" id="process">
+    <h2>How It Works</h2>
+    <p class="subtitle">Getting started is easy.</p>
+
+    <div class="steps">
+        <p><strong>01.</strong> Contact me and discuss your social media account.</p>
+        <p><strong>02.</strong> Send your ready-to-post videos through WhatsApp.</p>
+        <p><strong>03.</strong> Agree on the videos and posting schedule.</p>
+        <p><strong>04.</strong> Your agreed videos get published on Sunday!</p>
+    </div>
+</section>
+
+<!-- SECTION 4: PRICING -->
+<section id="pricing">
+    <h2>Simple Pricing</h2>
+    <p class="subtitle">One straightforward weekly package.</p>
+
+    <div class="card">
+        <h3>Weekly Social Media Assistance</h3>
+        <div class="price">₹1,000 <span>/ week</span></div>
+        <p>✓ Sunday video posting</p>
+        <p>✓ Multiple ready-to-post videos</p>
+        <p>✓ Saturday urgent posting by agreement</p>
+        <p>✓ Weekly posting coordination</p>
+        <p style="margin-top:15px;color:#65e6c4;">
+        No hidden charges. Agree on the schedule and workload first.
+        </p>
+    </div>
+</section>
+
+<!-- SECTION 5: CONTACT -->
+<section class="alt" id="contact">
+    <h2>Let's Work Together!</h2>
+    <p class="subtitle">
+    Want help keeping your business active on social media?
+    Get in touch to discuss your requirements.
+    </p>
+
+    <p><strong>Name:</strong> Hriday Dave</p>
+    <p><strong>Service:</strong> Social Media Video Posting</p>
+    <p><strong>Availability:</strong> Sundays and agreed Saturdays</p>
+
+    <a class="btn" href="https://wa.me/91XXXXXXXXXX">
+        WhatsApp Me
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Hriday Dave | Social Media Assistant</p>
+    <p>Helping businesses stay active online.</p>
+</footer>
+
+</body>
+</html>
